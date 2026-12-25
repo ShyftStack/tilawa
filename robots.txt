@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shyftstack.github.io/tilawa/sitemap.xml
